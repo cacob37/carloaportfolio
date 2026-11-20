@@ -1,0 +1,15 @@
+# ── Never published ───────────────────────────────────────────
+# Source resumes (only the exported PDF in assets/ is public)
+*.docx
+Resume/
+# Original, full-size photos and design sources
+images/
+Headshot V3.png
+# Local-only files kept for later (e.g. testimonial photos awaiting consent)
+_local/
+# Editor / OS clutter
+~$*
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/

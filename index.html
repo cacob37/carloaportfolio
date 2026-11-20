@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Security: only this site's own files may load, plus the GoatCounter analytics script
+         and its counter endpoint. No inline scripts or styles, no plugins, no forms, no frames.
+         (GitHub Pages can't send HTTP headers, so the policy is set here.) -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://gc.zgo.at; style-src 'self'; img-src 'self' https://carloa55.goatcounter.com; font-src 'self'; connect-src https://carloa55.goatcounter.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Carlo Acob — Data Analyst | SQL, Python &amp; Databricks</title>
+    <meta name="description" content="Carlo Acob is a data analyst at Vancouver Coastal Health building SQL, Databricks and Tableau analytics. Relocating to Toronto and open to data analyst and analytics engineering roles.">
+    <meta name="author" content="Carlo Acob">
+    <meta name="theme-color" content="#12111a">
+    <meta name="color-scheme" content="dark">
+    <link rel="canonical" href="https://cacob37.github.io/carloaportfolio/">
+
+    <!-- Link previews (LinkedIn, Slack, email, iMessage) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://cacob37.github.io/carloaportfolio/">
+    <meta property="og:title" content="Carlo Acob — Data Analyst">
+    <meta property="og:description" content="SQL, Python, Databricks and Tableau analytics that inform real decisions — from a $176M infrastructure project to dashboards for 1.25M people.">
+    <meta property="og:image" content="https://cacob37.github.io/carloaportfolio/assets/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Carlo Acob, Data Analyst — SQL, Python, Databricks, Tableau">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+    <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" as="image" href="assets/img/headshot.webp" type="image/webp">
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Turn on entrance animations before first paint (skipped for reduced-motion users).
+         Failsafe: if the page script never runs, drop the class so nothing stays hidden. -->
+    <script src="assets/js/motion-init.js"></script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Carlo Acob",
+        "jobTitle": "Data Analyst",
+        "worksFor": { "@type": "Organization", "name": "Vancouver Coastal Health" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Simon Fraser University" },
+        "url": "https://cacob37.github.io/carloaportfolio/",
+        "image": "https://cacob37.github.io/carloaportfolio/assets/img/headshot.webp",
+        "sameAs": ["https://www.linkedin.com/in/carloacob/"],
+        "knowsAbout": ["SQL", "Python", "Databricks", "Spark SQL", "Tableau", "Power BI", "Data Modeling", "ETL", "Microsoft Azure", "AWS"]
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Icon sprite: inline SVG instead of the full Font Awesome library -->
+    <svg class="sprite" aria-hidden="true" focusable="false">
+        <defs>
+            <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+            <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></symbol>
+            <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+            <symbol id="i-external" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></symbol>
+            <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+            <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+            <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></symbol>
+            <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></symbol>
+            <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M8 17v-4"/><path d="M13 17V9"/><path d="M18 17V5"/></symbol>
+            <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></symbol>
+            <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+            <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></symbol>
+            <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
+        </defs>
+    </svg>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- NAVBAR -->
+    <header class="site-header">
+        <nav class="container nav" aria-label="Primary">
+            <a href="#top" class="nav-brand">Carlo Acob</a>
+            <div class="nav-links">
+                <a href="#experience">Experience</a>
+                <a href="#skills">Skills</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <a href="https://www.linkedin.com/in/carloacob/" target="_blank" rel="noopener noreferrer" class="icon-btn" data-goatcounter-click="linkedin-nav" data-goatcounter-title="LinkedIn (nav)" aria-label="LinkedIn profile (opens in a new tab)">
+                    <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>
+                </a>
+                <a href="assets/Carlo-Acob-Resume.pdf" class="btn btn-primary btn-sm" target="_blank" rel="noopener" data-goatcounter-click="resume-nav" data-goatcounter-title="Resume download (nav)">
+                    <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+                    <span>Resume</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <!-- HERO -->
+        <section id="top" class="hero">
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <p class="eyebrow">Data Analyst &amp; Agile Team Lead · Vancouver Coastal Health</p>
+                    <h1 class="hero-headline">
+                        <span class="visually-hidden">Carlo Acob, data analyst who turns SQL into decisions</span>
+                        <span class="hero-static" aria-hidden="true">Data analyst</span>
+                        <span class="hero-typed-line" aria-hidden="true"><span class="typed-suffix" id="typed-text">who turns SQL into decisions.</span><span class="cursor">|</span></span>
+                    </h1>
+                    <p class="hero-bio">I'm Carlo. I write the SQL, build the Databricks pipelines and Tableau dashboards, and present the findings to the leaders who act on them. My forecasts helped shape a $176M infrastructure project. I also lead Agile ceremonies for our 15-person analytics team.</p>
+
+                    <div class="hero-cta">
+                        <a href="assets/Carlo-Acob-Resume.pdf" class="btn btn-primary" target="_blank" rel="noopener" data-goatcounter-click="resume-hero" data-goatcounter-title="Resume download (hero)">
+                            <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+                            Download resume (PDF)
+                        </a>
+                        <a href="mailto:c.acob9@gmail.com" class="btn btn-ghost" data-goatcounter-click="email-hero" data-goatcounter-title="Email (hero)">
+                            <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+                            Email me
+                        </a>
+                    </div>
+
+                    <p class="hero-status">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        Open to data analyst &amp; analytics engineering roles · Relocating to Toronto
+                    </p>
+                </div>
+                <div class="headshot">
+                    <img src="assets/img/headshot.webp" alt="Carlo Acob" width="600" height="600" fetchpriority="high">
+                </div>
+            </div>
+
+            <!-- Impact at a glance -->
+            <div class="container">
+                <ul class="stats" aria-label="Impact at a glance">
+                    <li class="stat"><span class="stat-num">$176M</span><span class="stat-label">infrastructure project shaped by my population forecasts</span></li>
+                    <li class="stat"><span class="stat-num">7</span><span class="stat-label">legacy Tableau dashboards migrated to Databricks</span></li>
+                    <li class="stat"><span class="stat-num">15</span><span class="stat-label">analysts I lead through sprints, stand-ups and retros</span></li>
+                    <li class="stat"><span class="stat-num">~7K</span><span class="stat-label">clients served by a generative AI tool I helped build</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section id="experience" class="section">
+            <div class="container">
+                <header class="section-head">
+                    <h2>Experience</h2>
+                    <p class="section-subtitle">Three-plus years across healthcare analytics, consulting and digital delivery.</p>
+                </header>
+
+                <ol class="timeline">
+
+                    <!-- VCH -->
+                    <li class="job">
+                        <div class="job-header">
+                            <div class="logo-tile"><img src="assets/img/logo-vch.webp" alt="Vancouver Coastal Health" width="287" height="72" loading="lazy" decoding="async"></div>
+                            <div class="job-title">
+                                <h3>Data Analyst &amp; Agile Team Lead</h3>
+                                <p class="job-company"><a href="https://www.vch.ca/en" target="_blank" rel="noopener noreferrer">Vancouver Coastal Health</a> · Vancouver, BC</p>
+                            </div>
+                            <p class="job-date">May 2024 — Present</p>
+                        </div>
+                        <p class="job-context">Analytics for one of BC's largest health authorities, serving 1.25M people.</p>
+                        <ul class="job-points">
+                            <li><strong>Migrated 7 legacy Tableau dashboards to Databricks Spark SQL</strong>, cutting one notebook from 20 cells to 3, and built 3 self-service Databricks Genie dashboards that ended recurring manual data pulls.</li>
+                            <li><strong>Forecast population growth for a $176M infrastructure project</strong> and presented the insights that shaped its scope and investment decisions to regional management.</li>
+                            <li><strong>Delivered the first multi-page dashboard for a sensitive healthcare program</strong>, covering thousands of clients across 5 regions and 10 years of history, built with stakeholders to map each client's journey. It now has 5,000+ views.</li>
+                            <li><strong>Completed hundreds of complex SQL requests</strong> across long-term care, home health and other program areas, using CTEs, window functions and subqueries on sensitive healthcare data.</li>
+                            <li><strong>Lead Agile ceremonies for 15 analysts across 8+ subject areas.</strong> Our retros drove data governance policy updates and a 20% reduction in Databricks cluster downtime.</li>
+                        </ul>
+                        <ul class="tags" aria-label="Tools used">
+                            <li>SQL</li><li>Spark SQL</li><li>Databricks</li><li>Databricks Genie</li><li>Tableau</li><li>Agile / Scrum</li>
+                        </ul>
+                    </li>
+
+                    <!-- Slalom -->
+                    <li class="job">
+                        <div class="job-header">
+                            <div class="logo-tile"><img src="assets/img/logo-slalom.webp" alt="Slalom" width="270" height="72" loading="lazy" decoding="async"></div>
+                            <div class="job-title">
+                                <h3>Data Analytics Consultant Intern</h3>
+                                <p class="job-company"><a href="https://www.slalom.com/ca/en" target="_blank" rel="noopener noreferrer">Slalom</a> · Vancouver, BC</p>
+                            </div>
+                            <p class="job-date">May 2023 — Oct 2023</p>
+                        </div>
+                        <p class="job-context">Embedded with client teams to turn ambiguous business problems into data products and strategy.</p>
+                        <ul class="job-points">
+                            <li><strong>Built executive Power BI dashboards</strong> with DAX for C-suite clients, tracking 3 core growth KPIs. The client commissioned 6 more dashboards and expanded the engagement.</li>
+                            <li><strong>Built Python components for a generative AI compliance service</strong> on Azure and OpenAI, automating workplace safety compliance materials for ~7,000 clients across industries and cutting 4 hours of manual work a day.</li>
+                            <li><strong>Helped roadmap a cloud migration for one of Canada's largest oil and gas companies</strong>, modeling a medallion architecture with a data architect and presenting Azure and AWS options to client stakeholders.</li>
+                        </ul>
+                        <ul class="tags" aria-label="Tools used">
+                            <li>Power BI</li><li>DAX</li><li>Python</li><li>Azure</li><li>OpenAI</li><li>AWS</li><li>Medallion architecture</li>
+                        </ul>
+                    </li>
+
+                    <!-- Conversion -->
+                    <li class="job">
+                        <div class="job-header">
+                            <div class="logo-tile"><img src="assets/img/logo-conversion.webp" alt="Conversion" width="453" height="48" loading="lazy" decoding="async"></div>
+                            <div class="job-title">
+                                <h3>Digital Project Manager Intern</h3>
+                                <p class="job-company"><a href="https://conversion.com/" target="_blank" rel="noopener noreferrer">Conversion</a> · Vancouver, BC</p>
+                            </div>
+                            <p class="job-date">May 2022 — Sep 2022</p>
+                        </div>
+                        <p class="job-context">Experimentation and conversion-optimization agency serving Fortune 500 clients.</p>
+                        <ul class="job-points">
+                            <li><strong>Became the first intern appointed as a project lead</strong>, managing timelines, design, dev and analytics teams, and client communication on client accounts, and exceeding output targets by 20%.</li>
+                            <li><strong>Delivered 20+ A/B testing and experimentation projects</strong> end to end with 3 cross-functional teams, from test ideation through launch and results.</li>
+                            <li><strong>Redesigned the company-wide QA/QC workflow</strong>, saving 3 hours per project on initial quality review and noticeably reducing bug rates.</li>
+                        </ul>
+                        <ul class="tags" aria-label="Skills used">
+                            <li>A/B testing</li><li>QA/QC</li><li>Project management</li><li>Stakeholder management</li>
+                        </ul>
+                    </li>
+
+                </ol>
+            </div>
+        </section>
+
+        <!-- Testimonials section: coming soon. -->
+
+        <!-- SKILLS -->
+        <section id="skills" class="section section--alt">
+            <div class="container">
+                <header class="section-head">
+                    <h2>Skills</h2>
+                    <p class="section-subtitle">What I use day to day. Highlighted tools are my core stack.</p>
+                </header>
+                <div class="skill-groups">
+                    <div class="skill-group">
+                        <h3><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>Languages &amp; querying</h3>
+                        <ul class="tags">
+                            <li class="tag-core">SQL</li><li>T-SQL</li><li class="tag-core">Spark SQL</li><li class="tag-core">Python</li><li>DAX</li><li>Power Query</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group">
+                        <h3><svg class="icon" aria-hidden="true"><use href="#i-database"/></svg>Data engineering</h3>
+                        <ul class="tags">
+                            <li>Data modeling</li><li>ETL / ELT</li><li>Data warehousing</li><li>Medallion architecture</li><li>Data quality</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group">
+                        <h3><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg>BI &amp; visualization</h3>
+                        <ul class="tags">
+                            <li class="tag-core">Tableau</li><li class="tag-core">Power BI</li><li>Databricks Genie</li><li>Excel</li><li>KPI reporting</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group">
+                        <h3><svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg>Cloud &amp; platforms</h3>
+                        <ul class="tags">
+                            <li class="tag-core">Databricks</li><li>Microsoft Azure</li><li>AWS</li><li>Google Cloud</li><li>SQL Server</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group">
+                        <h3><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg>Delivery &amp; leadership</h3>
+                        <ul class="tags">
+                            <li>Agile / Scrum</li><li>Sprint planning</li><li>Requirements gathering</li><li>Stakeholder management</li><li>Jira</li><li>Confluence</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION & VOLUNTEERING -->
+        <section id="education" class="section">
+            <div class="container">
+                <header class="section-head">
+                    <h2>Education &amp; certifications</h2>
+                </header>
+
+                <div class="edu-grid">
+                    <article class="edu-card">
+                        <div class="logo-tile logo-tile--sfu"><img src="assets/img/logo-sfu.webp" alt="Simon Fraser University" width="500" height="128" loading="lazy" decoding="async"></div>
+                        <div class="edu-body">
+                            <h3>Bachelor of Business Administration</h3>
+                            <p class="edu-school"><a href="https://www.sfu.ca" target="_blank" rel="noopener noreferrer">Simon Fraser University</a> · Sep 2020 — Apr 2023</p>
+                            <p class="edu-meta">Concentrations in Operations Management and Management Information Systems</p>
+                        </div>
+                    </article>
+                    <div class="cert-list">
+                        <div class="cert">
+                            <svg class="icon cert-icon" aria-hidden="true"><use href="#i-award"/></svg>
+                            <div>
+                                <p class="cert-name">Azure Fundamentals (AZ-900)</p>
+                                <p class="cert-issuer">Microsoft Certified</p>
+                            </div>
+                        </div>
+                        <div class="cert">
+                            <svg class="icon cert-icon" aria-hidden="true"><use href="#i-award"/></svg>
+                            <div>
+                                <p class="cert-name">Cloud Practitioner</p>
+                                <p class="cert-issuer">AWS Certified</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="sub-heading">Volunteering &amp; leadership</h3>
+                <div class="vol-grid">
+                    <article class="vol-card">
+                        <img src="assets/img/vol-brightideas.webp" alt="Bright Ideas program booklet" width="280" height="206" loading="lazy" decoding="async">
+                        <div>
+                            <h4>Bright Ideas Mentor</h4>
+                            <p>Mentored two high school teams through venture development, proof of concept and a final pitch to a panel of judges.</p>
+                        </div>
+                    </article>
+                    <article class="vol-card">
+                        <img src="assets/img/vol-photoclub.webp" alt="Cameras on a table at a photo club meetup" width="278" height="212" loading="lazy" decoding="async">
+                        <div>
+                            <h4>DSU Photo Club President</h4>
+                            <p>Co-founded Douglas College's photography club and grew it to 100+ active members, running events, curriculum and the executive team.</p>
+                        </div>
+                    </article>
+                    <article class="vol-card">
+                        <img src="assets/img/vol-enactus.webp" alt="Students at an Enactus workshop" width="281" height="209" loading="lazy" decoding="async">
+                        <div>
+                            <h4>Enactus Project Manager</h4>
+                            <p>Ran sustainable-entrepreneurship workshops for 8 months, guiding student teams from ideation to real business cases for local organizations.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="section contact">
+            <div class="container contact-inner">
+                <div class="contact-left">
+                    <h2>Let's connect</h2>
+                    <p class="contact-lead">I'm looking for my next data role and relocating to Toronto. If your team needs someone who can write the query <em>and</em> present the answer, I'd love to talk.</p>
+
+                    <h3 class="label">What I'm looking for</h3>
+                    <ul class="contact-list">
+                        <li><strong>Roles:</strong> Data Analyst · Analytics Engineer · Data Engineer · Solutions Engineer</li>
+                        <li><strong>Location:</strong> Toronto, ON.</li>
+                        <li><strong>Teams</strong> that make decisions with data and partner genuinely across functions.</li>
+                        <li><strong>Organizations</strong> that invest in their people and build things that make a real difference.</li>
+                    </ul>
+                </div>
+
+                <aside class="contact-card" aria-label="Contact details">
+                    <div class="reach">
+                        <p class="reach-title"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email</p>
+                        <div class="reach-row">
+                            <a href="mailto:c.acob9@gmail.com" id="email-link" data-goatcounter-click="email-contact-link" data-goatcounter-title="Email link (contact)">c.acob9@gmail.com</a>
+                            <button type="button" class="copy-btn" id="copy-email" data-email="c.acob9@gmail.com" aria-label="Copy email address" data-goatcounter-click="email-copy" data-goatcounter-title="Email copied (contact)">
+                                <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>
+                                <span class="copy-text">Copy</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="reach">
+                        <p class="reach-title"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</p>
+                        <a href="https://www.linkedin.com/in/carloacob/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="linkedin-contact" data-goatcounter-title="LinkedIn (contact)">linkedin.com/in/carloacob</a>
+                    </div>
+                    <div class="reach">
+                        <p class="reach-title"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Location</p>
+                        <p>Toronto, ON (relocating)</p>
+                    </div>
+                    <div class="contact-actions">
+                        <a href="assets/Carlo-Acob-Resume.pdf" class="btn btn-primary btn-block" target="_blank" rel="noopener" data-goatcounter-click="resume-contact" data-goatcounter-title="Resume download (contact)">
+                            <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+                            Download resume (PDF)
+                        </a>
+                        <a href="mailto:c.acob9@gmail.com" class="btn btn-ghost btn-block" data-goatcounter-click="email-contact-btn" data-goatcounter-title="Email button (contact)">
+                            <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+                            Email me
+                        </a>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© 2026 Carlo Acob · Last updated <time datetime="2026-12">December 2026</time></p>
+            <a href="#top">Back to top ↑</a>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+
+    <!-- Privacy-friendly analytics: no cookies, no personal data. Pinned with SRI. -->
+    <script data-goatcounter="https://carloa55.goatcounter.com/count"
+            async src="https://gc.zgo.at/count.v4.js"
+            crossorigin="anonymous"
+            integrity="sha384-nRw6qfbWyJha9LhsOtSb2YJDyZdKvvCFh0fJYlkquSFjUxp9FVNugbfy8q1jdxI+"></script>
+
+</body>
+</html>
