@@ -23,7 +23,8 @@ index.html            the page
 styles.css            all styles
 assets/js/            page scripts (no inline scripts, as the CSP requires)
 assets/img/           optimized WebP images
-assets/fonts/         Inter (SIL Open Font License, see OFL.txt)
+assets/fonts/         Inter (body) and Newsreader (headings), both SIL Open Font License
+                      (OFL.txt, OFL-Newsreader.txt)
 assets/Carlo-Acob-Resume.pdf
 sitemap.xml
 ```

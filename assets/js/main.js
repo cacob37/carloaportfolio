@@ -1,5 +1,5 @@
-// Page behaviour: typewriter, copy-email, active nav link, header state,
-// scroll reveals and stat count-ups. Loaded at the end of <body>.
+// Page behaviour: typewriter, copy-email, active nav link, phone menu,
+// header state, scroll reveals and stat count-ups. Loaded at the end of <body>.
 (function () {
     // ── Typewriter (static text when the visitor prefers reduced motion) ──
     var suffixes = [
@@ -61,6 +61,35 @@
         document.querySelectorAll("main section[id]").forEach(function (s) { io.observe(s); });
     }
 
+    // ── Phone menu: opens below the header; Escape, a link or widening the window closes it ──
+    var menuBtn = document.querySelector(".menu-btn");
+    var menu = document.getElementById("mobile-menu");
+    if (menuBtn && menu) {
+        var menuLabel = menuBtn.querySelector(".menu-label");
+        var setMenu = function (open) {
+            menu.hidden = !open;
+            menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+            if (menuLabel) menuLabel.textContent = open ? "Close" : "Menu";
+        };
+        menuBtn.addEventListener("click", function () {
+            var open = menu.hidden;
+            setMenu(open);
+            if (open) {
+                var first = menu.querySelector("a");
+                if (first) first.focus();
+            }
+        });
+        menu.addEventListener("click", function (e) {
+            if (e.target.closest("a")) setMenu(false);
+        });
+        document.addEventListener("keydown", function (e) {
+            if (e.key === "Escape" && !menu.hidden) { setMenu(false); menuBtn.focus(); }
+        });
+        window.addEventListener("resize", function () {
+            if (window.innerWidth > 860 && !menu.hidden) setMenu(false);
+        });
+    }
+
     // ── Header: firmer background and shadow once the page has scrolled ──
     var header = document.querySelector(".site-header");
     if (header) {
@@ -90,6 +119,7 @@
             var start = null, DURATION = 1100;
             el.setAttribute("aria-label", el.textContent.trim());
             var step = function (t) {
+                if (el.hasAttribute("data-final")) return;   // the print handler below set the final value
                 if (start === null) start = t;
                 var p = Math.min((t - start) / DURATION, 1);
                 var eased = 1 - Math.pow(1 - p, 3);
@@ -122,7 +152,17 @@
             });
         }, { rootMargin: "0px 0px -8% 0px", threshold: 0.12 });
 
+        // Printing mid count-up would capture a half-counted number: snap to the final values
+        window.addEventListener("beforeprint", function () {
+            // Only numbers that have started counting carry an aria-label; the rest still show their real value
+            document.querySelectorAll(".stat-num[aria-label]").forEach(function (n) {
+                n.setAttribute("data-final", "");
+                n.textContent = n.getAttribute("aria-label");
+            });
+        });
+
         targets.forEach(function (el) { reveal.observe(el); });
-        document.querySelectorAll(".timeline").forEach(function (el) { reveal.observe(el); });
+        // Timeline rail and project cards (whose diagrams draw once visible); no stagger
+        document.querySelectorAll(".timeline, .project").forEach(function (el) { reveal.observe(el); });
     }
 })();
